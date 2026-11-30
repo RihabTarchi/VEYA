@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">VEYA</string>
+    <string name="titre_accueil">VEYA</string>
+    <string name="slogan">Apprends une langue avec la caméra</string>
+    <string name="label_langue">Langue à apprendre</string>
+    <string name="btn_scanner">Scanner un objet</string>
+    <string name="btn_carnet">Mon carnet de vocabulaire</string>
+
+    <string name="titre_scan">Scanner un objet</string>
+    <string name="btn_photo">Prendre une photo</string>
+    <string name="label_original">Mot reconnu (anglais)</string>
+    <string name="label_traduction">Traduction</string>
+    <string name="btn_ecouter">Écouter</string>
+    <string name="btn_enregistrer">Enregistrer</string>
+    <string name="analyse_en_cours">Analyse en cours…</string>
+    <string name="traduction_en_cours">Traduction en cours…</string>
+    <string name="aucun_objet">Aucun objet reconnu, réessaie</string>
+    <string name="erreur_analyse">Erreur lors de l\'analyse</string>
+    <string name="erreur_traduction">Erreur de traduction</string>
+    <string name="erreur_modele">Impossible de télécharger le modèle de traduction (vérifie Internet)</string>
+    <string name="msg_pas_camera">Aucune application caméra trouvée</string>
+    <string name="msg_photo_d_abord">Prends d\'abord une photo</string>
+    <string name="mot_enregistre">Mot enregistré !</string>
+
+    <string name="titre_carnet">Mon carnet</string>
+    <string name="carnet_vide">Aucun mot enregistré pour le moment</string>
+
+    <string name="titre_detail">Détail du mot</string>
+    <string name="hint_original">Mot original</string>
+    <string name="hint_traduction">Traduction</string>
+    <string name="btn_modifier">Modifier</string>
+    <string name="btn_supprimer">Supprimer</string>
+    <string name="btn_partager">Partager</string>
+    <string name="mot_modifie">Mot modifié</string>
+    <string name="mot_supprime">Mot supprimé</string>
+</resources>
